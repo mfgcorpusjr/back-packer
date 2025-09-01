@@ -8,7 +8,7 @@ export default function MobileMenu() {
           <a
             key={id}
             href={href}
-            className="block bg-gray-50 p-2 transition-colors hover:bg-gray-100 hover:text-teal-500 duration-300"
+            className="block bg-gray-50 p-2 transition-colors hover:bg-gray-100 hover:text-cyan-500 duration-300"
           >
             {text}
           </a>
@@ -21,7 +21,7 @@ export default function MobileMenu() {
             key={id}
             href={href}
             target="_blank"
-            className="text-2xl transition-colors hover:text-teal-500 duration-300"
+            className="text-2xl transition-colors hover:text-cyan-500 duration-300"
           >
             <Logo />
           </a>

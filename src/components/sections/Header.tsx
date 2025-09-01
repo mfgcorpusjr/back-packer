@@ -13,14 +13,14 @@ export default function Header() {
     <header className="fixed top-0 left-0 right-0 z-10 bg-white shadow">
       <nav className="section py-4 flex justify-between items-center flex-wrap">
         <a href="#" className="text-2xl font-bold">
-          Back<span className="text-teal-500">Packer</span>
+          Back<span className="text-cyan-500">Packer</span>
         </a>
 
         <DesktopMenu />
 
         <IoReorderThreeSharp
           onClick={handleToggleMobileNav}
-          className="md:hidden text-2xl transition-colors hover:text-teal-500 duration-300 cursor-pointer"
+          className="md:hidden text-2xl transition-colors hover:text-cyan-500 duration-300 cursor-pointer"
         />
 
         {isMobileNav && <MobileMenu />}

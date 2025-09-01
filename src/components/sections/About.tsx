@@ -8,11 +8,11 @@ export default function About() {
       <Title title="About" subTitle="Us" />
 
       <div className="flex flex-col lg:flex-row gap-4 lg:gap-8">
-        <div className="flex-1 border-8 border-teal-500">
+        <div className="flex-1 border-8 border-cyan-500">
           <img src={aboutImg} className="lg:translate-4" />
         </div>
 
-        <div className="flex-1 space-y-4 pt-4 lg:pt-8">
+        <div className="flex-1 space-y-4 pt-6">
           <h3 className="text-3xl font-semibold">Explore the Difference</h3>
           <p className="text-gray-400">
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
@@ -25,7 +25,7 @@ export default function About() {
             pariatur.
           </p>
 
-          <button className="px-4 py-2 bg-teal-500  text-white tracking-wider cursor-pointer transition-colors hover:bg-teal-600 duration-300">
+          <button className="px-4 py-2 bg-cyan-500  text-white tracking-wider cursor-pointer transition-colors hover:bg-cyan-600 duration-300">
             READ MORE
           </button>
         </div>

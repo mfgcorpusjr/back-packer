@@ -8,7 +8,7 @@ export default function DesktopMenu() {
           <a
             key={id}
             href={href}
-            className="transition-colors hover:text-teal-500 duration-300"
+            className="transition-colors hover:text-cyan-500 duration-300"
           >
             {text}
           </a>
@@ -21,7 +21,7 @@ export default function DesktopMenu() {
             key={id}
             href={href}
             target="_blank"
-            className="text-2xl transition-colors hover:text-teal-500 duration-300"
+            className="text-2xl transition-colors hover:text-cyan-500 duration-300"
           >
             <Logo />
           </a>
