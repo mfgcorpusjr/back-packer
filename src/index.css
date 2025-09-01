@@ -1,6 +1,9 @@
 @import "tailwindcss";
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+  }
   body {
     font-family: "Poppins", sans-serif;
   }
@@ -9,5 +12,6 @@
 @layer components {
   .section {
     @apply max-w-7xl mx-auto px-4;
+    scroll-margin-top: 60px;
   }
 }

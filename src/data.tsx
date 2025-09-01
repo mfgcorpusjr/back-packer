@@ -13,10 +13,10 @@ import tour3 from "@/assets/images/tour-3.jpeg";
 import tour4 from "@/assets/images/tour-4.jpeg";
 
 export const navLinks = [
-  { id: 1, text: "Home", href: "#" },
-  { id: 2, text: "About", href: "#" },
-  { id: 3, text: "Services", href: "#" },
-  { id: 4, text: "Tours", href: "#" },
+  { id: 1, text: "Home", href: "#home" },
+  { id: 2, text: "About", href: "#about" },
+  { id: 3, text: "Services", href: "#services" },
+  { id: 4, text: "Tours", href: "#tours" },
 ];
 
 export const socialLinks = [

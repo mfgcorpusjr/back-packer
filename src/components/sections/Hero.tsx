@@ -3,6 +3,7 @@ import heroImg from "@/assets/images/hero.jpg";
 export default function Hero() {
   return (
     <section
+      id="home"
       className="h-screen flex justify-center items-center bg-no-repeat bg-cover bg-center p-8"
       style={{ backgroundImage: `url(${heroImg})` }}
     >

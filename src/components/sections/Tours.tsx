@@ -6,12 +6,15 @@ import { tours } from "@/data";
 
 export default function Tours() {
   return (
-    <section className="section py-20">
+    <section id="tours" className="section py-20">
       <Title title="Featured" subTitle="Tours" />
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         {tours.map((tour) => (
-          <div className="bg-gray-50 shadow transition-transform hover:scale-105 duration-500">
+          <div
+            key={tour.id}
+            className="bg-gray-50 shadow transition-transform hover:scale-105 duration-500"
+          >
             <div className="relative">
               <img src={tour.image} alt={tour.title} />
               <div className="absolute bottom-0 right-0 px-2 py-1  bg-cyan-500 text-sm">

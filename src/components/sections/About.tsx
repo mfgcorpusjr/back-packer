@@ -4,7 +4,7 @@ import aboutImg from "@/assets/images/about.jpeg";
 
 export default function About() {
   return (
-    <section className="section py-20">
+    <section id="about" className="section py-20">
       <Title title="About" subTitle="Us" />
 
       <div className="flex flex-col lg:flex-row gap-4 lg:gap-8">

@@ -5,7 +5,7 @@ import { services } from "@/data";
 export default function Services() {
   return (
     <div className="bg-gray-100">
-      <section className="section py-20">
+      <section id="services" className="section py-20">
         <Title title="Our" subTitle="Services" />
 
         <div className="flex flex-col md:flex-row gap-8">
