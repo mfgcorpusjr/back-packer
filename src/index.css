@@ -5,3 +5,9 @@
     font-family: "Poppins", sans-serif;
   }
 }
+
+@layer components {
+  .section {
+    @apply max-w-7xl mx-auto px-4;
+  }
+}
